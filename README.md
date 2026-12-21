@@ -200,6 +200,7 @@ AI资源工具导航站收录 / Find all the best AI directories
 | 名称 | 描述 |
 |------|------|
 | [Openrouter](https://openrouter.ai/) | 提供多种AI模型API接口的统一平台 |
+| [Ace Data Cloud](https://platform.acedata.cloud/) | 提供图像、音频和视频 API，支持按任务 ID 查询生成结果 |
 | [Openart](https://openart.ai/) | AI生成艺术作品的创作和分享平台 |
 | [Replicate](https://replicate.com/) | 云端AI模型部署和运行服务平台 |
 | [huggingface](https://huggingface.co/) | 提供多种AI模型API接口的统一平台 |
